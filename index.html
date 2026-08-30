@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>問い録 — 声で掘り下げるツリーメモ</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎙️</text></svg>" />
+</head>
+<body>
+  <header id="topbar">
+    <button id="btnList" class="bar-btn" type="button">一覧</button>
+    <button id="btnTitle" class="bar-title" type="button" title="タップで名前を変える"></button>
+    <button id="btnNew" class="bar-btn" type="button">＋新規</button>
+  </header>
+  <main id="canvasWrap">
+    <div id="canvas">
+      <svg id="edges" xmlns="http://www.w3.org/2000/svg"></svg>
+      <div id="nodes"></div>
+    </div>
+  </main>
+  <div id="hint" hidden>箱をタップして録音 → 箱の下の ＋ で問いをつなげる</div>
+  <div id="overlayRoot" hidden></div>
+  <div id="toast" hidden></div>
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>
